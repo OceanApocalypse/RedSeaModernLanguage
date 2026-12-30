@@ -6,7 +6,7 @@
 	<ItemGroup>
 		<!-- CLI -->
 		<PackageVersion Include="SixLabors.ImageSharp" Version="4.1.4" />
-		<PackageVersion Include="Spectre.Console" Version="0.57.2" />
+		<PackageVersion Include="Spectre.Console" Version="0.58.0" />
 		<PackageVersion Include="System.CommandLine" Version="3.0.1" />
 		
 		<!-- Tests and benchmarks -->
